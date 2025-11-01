@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SwagLabsSuite]">
+  <test thread-count="5" name="SwagLabsTests(failed)">
+    <classes>
+      <class name="TestNg2.Demo">
+        <methods>
+          <include name="cartPageShowsItems"/>
+          <include name="lockedOutUserCannotLogin"/>
+          <include name="addSingleProductToCart"/>
+          <include name="checkoutFailsIfPostalCodeMissing"/>
+          <include name="tearDown"/>
+          <include name="productDetailsOpenCorrectly"/>
+          <include name="productSortLowToHigh"/>
+          <include name="loginWithInvalidUsername"/>
+          <include name="checkoutFailsIfFirstNameMissing"/>
+          <include name="checkoutFailsIfLastNameMissing"/>
+          <include name="completeCheckoutSuccess"/>
+          <include name="loginWithValidCredentials"/>
+          <include name="removeProductFromCart"/>
+          <include name="inventoryPageShowsProducts"/>
+          <include name="loginWithInvalidPassword"/>
+          <include name="backButtonFromCheckoutOverviewWorks"/>
+          <include name="logoutAfterLogin"/>
+          <include name="loginEmptyUsernamePassword"/>
+          <include name="addMultipleProductsToCart"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- TestNg2.Demo -->
+    </classes>
+  </test> <!-- SwagLabsTests(failed) -->
+</suite> <!-- Failed suite [SwagLabsSuite] -->

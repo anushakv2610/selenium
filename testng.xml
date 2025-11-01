@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="SwagLabsSuite">
+
+    <!-- ✅ VALID LOGIN -->
+    <test name="TC01_ValidLogin">
+        <parameter name="username" value="standard_user"/>
+        <parameter name="password" value="secret_sauce"/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ LOCKED OUT USER -->
+    <test name="TC02_LockedOutUser">
+        <parameter name="username" value="locked_out_user"/>
+        <parameter name="password" value="secret_sauce"/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ PROBLEM USER -->
+    <test name="TC03_ProblemUser">
+        <parameter name="username" value="problem_user"/>
+        <parameter name="password" value="secret_sauce"/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ PERFORMANCE GLITCH USER -->
+    <test name="TC04_PerformanceUser">
+        <parameter name="username" value="performance_glitch_user"/>
+        <parameter name="password" value="secret_sauce"/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ INVALID PASSWORD -->
+    <test name="TC05_InvalidPassword">
+        <parameter name="username" value="standard_user"/>
+        <parameter name="password" value="wrong_pass"/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ INVALID USER -->
+    <test name="TC06_InvalidUser">
+        <parameter name="username" value="unknown_user"/>
+        <parameter name="password" value="secret_sauce"/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ EMPTY USERNAME -->
+    <test name="TC07_EmptyUsername">
+        <parameter name="username" value=""/>
+        <parameter name="password" value="secret_sauce"/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ EMPTY PASSWORD -->
+    <test name="TC08_EmptyPassword">
+        <parameter name="username" value="standard_user"/>
+        <parameter name="password" value=""/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ BOTH EMPTY -->
+    <test name="TC09_BothEmpty">
+        <parameter name="username" value=""/>
+        <parameter name="password" value=""/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ SPECIAL CHARACTERS -->
+    <test name="TC10_SpecialChars">
+        <parameter name="username" value="!@#$%"/>
+        <parameter name="password" value="secret_sauce"/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ LONG USERNAME -->
+    <test name="TC11_LongUsername">
+        <parameter name="username" value="thisisaverylongusername_exceedinglimits"/>
+        <parameter name="password" value="secret_sauce"/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ LONG PASSWORD -->
+    <test name="TC12_LongPassword">
+        <parameter name="username" value="standard_user"/>
+        <parameter name="password" value="averylongpasswordthatiswrong1234567890"/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ CASE SENSITIVE TEST -->
+    <test name="TC13_CaseSensitiveUsername">
+        <parameter name="username" value="Standard_User"/>
+        <parameter name="password" value="secret_sauce"/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ CASE SENSITIVE PASSWORD -->
+    <test name="TC14_CaseSensitivePassword">
+        <parameter name="username" value="standard_user"/>
+        <parameter name="password" value="Secret_Sauce"/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ SPACES IN USERNAME -->
+    <test name="TC15_UsernameWithSpaces">
+        <parameter name="username" value=" standard_user "/>
+        <parameter name="password" value="secret_sauce"/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ SPACES IN PASSWORD -->
+    <test name="TC16_PasswordWithSpaces">
+        <parameter name="username" value="standard_user"/>
+        <parameter name="password" value=" secret_sauce "/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ NUMERIC USERNAME -->
+    <test name="TC17_NumericUsername">
+        <parameter name="username" value="123456"/>
+        <parameter name="password" value="secret_sauce"/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ BLANK SPACES ONLY -->
+    <test name="TC18_BlankSpacesOnly">
+        <parameter name="username" value="     "/>
+        <parameter name="password" value="     "/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ❌ SQL INJECTION -->
+    <test name="TC19_SQLInjection">
+        <parameter name="username" value="standard_user' OR '1'='1"/>
+        <parameter name="password" value="secret_sauce"/>
+        <classes>
+            <class name="swaglabs_testcases.SwagLabsLoginTest"/>
+        </classes>
+    </test>
+
+   
+
+</suite>
